@@ -1,0 +1,23 @@
+{
+  "name": "technical-assessment",
+  "version": "1.0.0",
+  "description": "Full-Stack Developer Technical Assessment Solutions",
+  "main": "index.js",
+  "scripts": {
+    "task1": "node task1_text_analyzer.js",
+    "task2": "node task2_async_fetcher.js",
+    "task3": "node task3_rate_limiter.js",
+    "test": "npm run task1 && npm run task2 && npm run task3"
+  },
+  "keywords": [
+    "javascript",
+    "assessment",
+    "technical-test"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
